@@ -30,7 +30,7 @@ Node: npm install node@latest -g or download LTS version from node site
 # Reactjs Frontend
 # Installation
 Clone the repo
-git clone https://github.com/Poonam1910/Ticket-Management-System.git
+git clone https://github.com/Sachin-1415/IT-asset-and-ticket-management.git
 
 Install NPM packages
 npm install
@@ -46,8 +46,7 @@ npm start
  
 # Installation with docker:
 Clone the repo:
-git clone https://github.com/Poonam1910/Ticket-Management-System.git
-
+git clone https://github.com/Sachin-1415/IT-asset-and-ticket-management.git
 Build the docker image:
 docker build -t <image_name>/<image_tag> -f Dockerfile.prod .
 
@@ -57,7 +56,7 @@ docker run --name <container_name> -p 80:80 -d <image_name>/<image_tag>
  # Nodejs backend
 # Installation
 Clone the repo
-git clone https://github.com/Poonam1910/Ticket-Management-Server-API.git
+git clone https://github.com/Sachin-1415/IT-asset-and-ticket-management.git
 
 Install NPM packages
 npm install
@@ -73,7 +72,7 @@ npm run app
 
 # Installation with docker:
 Clone the repo:
-git clone https://github.com/Poonam1910/Ticket-Management-Server-API.git
+git clone https://github.com/Sachin-1415/IT-asset-and-ticket-management.git
 
 Build the docker image:
 docker build -t <image_name>/<image_tag> -f Dockerfile.prod .
